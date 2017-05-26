@@ -1,11 +1,11 @@
 User Guide
-How to Use Mock?
-How to Use CircuitBreaker （熔断）?
-How to Use Degrade（降级）?
-How to Use Kryo?
-How to Use Fst?
-How to Use Two Protocol （TCP/HTTP）?
-How to Use Annotation for HTTP?
+* How to Use Mock?
+* How to Use CircuitBreaker （熔断）?
+* How to Use Degrade（降级）?
+* How to Use Kryo?
+* How to Use Fst?
+* How to Use Two Protocol （TCP/HTTP）?
+* How to Use Annotation for HTTP?
 1. How to Use Mock? 
 ``````API Interface 
  package com.foo;
