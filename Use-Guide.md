@@ -57,10 +57,10 @@ dubbo.protocol.serialization=kryo
 1. Provider
 <dubbo:service id="demoService" interface="com.foo.DemoService" serialization="Fst" />
 or
-<dubbo:protocol port="20880" serialization="Fst" />
+<dubbo:protocol port="20880" serialization="fst" />
 or
 dubbo.properties
-dubbo.protocol.serialization=kryo
+dubbo.protocol.serialization=fst
 ``````
 6. How to Use Two Protocol （TCP/HTTP）?
 ``````
