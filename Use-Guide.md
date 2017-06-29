@@ -6,6 +6,7 @@ User Guide
 * How to Use Fst?
 * How to Use Two Protocol （TCP/HTTP）?
 * How to Use Annotation for HTTP?
+* How to Use Netty4?
 1. How to Use Mock? 
 ``````API Interface 
  package com.foo;
@@ -78,3 +79,13 @@ public byte[] sayHello2(@Parameter(value = "name", required = false) List<String
     return new byte[]{1,2,3,4};
 }
 ```````
+8. How to Use Netty4?
+``````
+1、provider和consumer 配置文件方式
+         使用Netty4应在consumer，provider xml中配置:
+         <dubbo:protocol transporter="netty4" server="netty4" client="netty4"/>
+2、dubbo properties
+         dubbo.protocol.transporter=netty4
+         dubbo.protocol.server=netty4
+         dubbo.protocol.client=netty4
+``````
